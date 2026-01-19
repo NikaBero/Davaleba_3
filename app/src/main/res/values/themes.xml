@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Davaleba_2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#C67C4E</item>
+    </style>
+
+    <style name="Theme.Davaleba_2" parent="Base.Theme.Davaleba_2" />
+
+    <style name="RoundedSquare">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item> </style>
+
+    <style name="CustomOutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">#EAEAEA</item>
+        <item name="android:textColor">#2F2D2C</item>
+    </style>
+</resources>

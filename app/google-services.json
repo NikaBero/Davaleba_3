@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "36207266617",
+    "project_id": "coffeeapp-davaleba",
+    "storage_bucket": "coffeeapp-davaleba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36207266617:android:c35f186da9be5a2eb7b6e8",
+        "android_client_info": {
+          "package_name": "com.example.davaleba_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGtPNJzzBeIgl3du0AdM2oPW_QYfc3iGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
